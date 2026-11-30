@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Planificadores · Lab IA · JAC Universe</title>
+  <link rel="stylesheet" href="../editorial.css">
+  <script src="planificadores.js" defer></script>
+</head>
+<body><main>
+  <a href="../#lab">← Lab IA · Universo JACA</a>
+  <h1 id="title">Planificadores del Lab IA</h1>
+  <p id="description">Elige una herramienta. Los datos se procesan en tu navegador.</p>
+  <nav aria-label="Herramientas"><a href="?tool=objetivos">Objetivos</a> · <a href="?tool=riesgos">Riesgos</a> · <a href="?tool=ruta">Ruta de aprendizaje</a></nav>
+  <form id="planner" hidden><div id="fields"></div><button>Generar borrador</button></form>
+  <section id="results" hidden aria-labelledby="result-title">
+    <h2 id="result-title" tabindex="-1">Resultado</h2>
+    <dl id="output"></dl>
+    <a id="reference">Consultar la referencia metodológica</a>
+  </section>
+</main></body>
+</html>

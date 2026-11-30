@@ -1,0 +1,12 @@
+<!doctype html><html lang="es-CO"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Calculadora de ROI digital · JAC Universe</title><link rel="stylesheet" href="../editorial.css"><main><a href="../">← Universo JACA</a><h1>Calculadora de ROI digital</h1><p>Usa la misma moneda y el mismo periodo para los beneficios y los costos. La fórmula es (beneficios − costos) ÷ costos × 100. El resultado depende de tus estimaciones.</p><form id="roi"><label>Beneficios estimados <input name="beneficios" type="number" min="0" step="any" required></label><label>Costos totales <input name="costos" type="number" min="0.01" step="any" required></label><button>Calcular ROI</button></form><p><output id="resultado" aria-live="polite"></output></p></main><script>
+const form = document.querySelector('#roi');
+form.addEventListener('submit', event => {
+  event.preventDefault();
+  const benefits = form.elements.beneficios.valueAsNumber;
+  const costs = form.elements.costos.valueAsNumber;
+  const roi = (benefits - costs) / costs;
+  document.querySelector('#resultado').textContent = Number.isFinite(roi)
+    ? 'ROI estimado: ' + new Intl.NumberFormat('es-CO',{style:'percent',maximumFractionDigits:2}).format(roi)
+    : 'Revisa los valores e inténtalo de nuevo.';
+});
+</script></html>

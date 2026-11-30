@@ -5,9 +5,9 @@ Sistema solar interactivo con navegación inmersiva. Dark/gold aesthetic, respon
 
 ### Características
 
-- **Sistema solar navegable** — 11 planetas, 3 órbitas, cada uno representa una sección (Acerca, Expertise, Blog, Arsenal IA, Lab IA, Cursos, Servicios, Membresía, Streaming, Directorio, Contacto)
+- **Sistema solar navegable** — 11 planetas, 4 órbitas, cada uno representa una sección (Acerca, Expertise, Blog, Arsenal IA, Lab IA, Cursos, Servicios, Membresía, Streaming, Directorio, Contacto)
 - **Directorio curado** — 107 herramientas de IA categorizadas (LLMs, Agentes, Video, Imagen, Audio, Educación, etc.)
-- **Testimonios verificados** — De empresas, universidades y estudiantes
+- **Perfil y proyectos** — Trayectoria profesional y casos de 2026 basados en el CV
 - **Generative art** — Flow field con partículas vivas, semilla determinística "JORGE"
 - **Sistema de temas** — Dark, Light, Alto Contraste con toggle
 - **Accesibilidad** — WCAG 2.1 AA, skip nav, focus visible, aria labels, navegación por teclado
@@ -21,7 +21,6 @@ Sistema solar interactivo con navegación inmersiva. Dark/gold aesthetic, respon
 ✅ Generative art "Stellar Drift"  
 ✅ UX Copy audit y reescritura  
 ✅ 107 herramientas desde Trello integradas  
-✅ Testimonios de empresa + academia + estudiantes  
 
 ### Stack
 
@@ -56,7 +55,7 @@ Jorge Andrés Casas Acero
 Consultor en transformación digital, profesor, diseñador instruccional, especialista en IA  
 Bogotá, Colombia
 
-- Email: jcasasacero@gmail.com
+- Email: jorgecasasacero@gmail.com
 - LinkedIn: linkedin.com/in/jorgeandrescasas
 - Twitter/X: @jcasasacero
 
