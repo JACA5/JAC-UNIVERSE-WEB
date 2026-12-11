@@ -1981,6 +1981,7 @@ input:focus, textarea:focus {
 /* Opciones */
 .diag-opts { display: flex; flex-direction: column; gap: 9px; margin-bottom: 28px; }
 .diag-opt {
+  text-align:left;
   padding: 13px 18px;
   border: 1px solid rgba(201,168,76,.14); border-radius: 4px;
   background: rgba(201,168,76,.02);
@@ -2084,7 +2085,8 @@ input:focus, textarea:focus {
   box-shadow: 0 30px 90px rgba(0,0,0,.15);
 }
 [data-theme="light"] .diag-q, [data-theme="light"] .diag-title { color: #1a1208; }
-[data-theme="light"] .diag-opt { color: rgba(30,20,8,.7); background: rgba(122,82,0,.03); border-color: rgba(0,0,0,.1); }
+[data-theme="light"] .diag-opt {
+  text-align:left; color: rgba(30,20,8,.7); background: rgba(122,82,0,.03); border-color: rgba(0,0,0,.1); }
 [data-theme="light"] .diag-opt:hover, [data-theme="light"] .diag-opt.sel { color: #1a1208; }
 [data-theme="light"] .diag-rec-txt { color: rgba(30,20,8,.75); }
 
@@ -2648,13 +2650,13 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
 </div>
 
 <div id="prog"></div>
-<div id="bk" onclick="back()">
+<button id="bk" type="button" onclick="back()">
   <svg width="11" height="8" viewBox="0 0 11 8" fill="none"><path d="M10 4H1M1 4L4 1M1 4L4 7" stroke="currentColor" stroke-width="1.2"/></svg>Universo JACA
-</div>
+</button>
 <div id="loc"><div id="ldot"></div><span id="lname">&#8212;</span></div>
 
 <!-- PAGES -->
-<div id="pages" role="main" id="main-content">
+<div id="pages" role="main" inert>
 
 <!-- HOME -->
 <div id="pg-home" class="pg">
@@ -2902,18 +2904,18 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="LG">
       <!-- ── DESTACADA: Diagnóstico ── -->
       <div class="LC tilt FL rev">
-        <div><div class="LST slv"><div class="LD"></div>En vivo</div><div class="LICO"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="rgba(110,220,140,.72)" stroke-width="1"/><circle cx="11" cy="11" r="4.5" stroke="rgba(110,220,140,.4)" stroke-width="1"/><circle cx="11" cy="11" r="1.4" fill="rgba(110,220,140,.9)"/><line x1="11" y1="1" x2="11" y2="6.5" stroke="rgba(110,220,140,.36)" stroke-width="1"/><line x1="11" y1="15.5" x2="11" y2="21" stroke="rgba(110,220,140,.36)" stroke-width="1"/><line x1="1" y1="11" x2="6.5" y2="11" stroke="rgba(110,220,140,.36)" stroke-width="1"/><line x1="15.5" y1="11" x2="21" y2="11" stroke="rgba(110,220,140,.36)" stroke-width="1"/></svg></div><div class="LTT">Diagnóstico de Madurez Digital</div><p class="LDC">Responde 15 preguntas y recibe tu puntuación, mapa de brechas por dimensión y recomendaciones priorizadas al instante.</p><div class="LMI"><strong>3-5 min</strong>&nbsp;·&nbsp;<strong>5 dimensiones</strong>&nbsp;·&nbsp;Gratis</div><div class="lc-cta"><div class="bP" onclick="diagOpen()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')diagOpen()">Iniciar diagnóstico</div><span class="badge bF">Gratis</span></div></div>
+        <div><div class="LST slv"><div class="LD"></div>En vivo</div><div class="LICO"><svg width="22" height="22" viewBox="0 0 22 22" fill="none"><circle cx="11" cy="11" r="10" stroke="rgba(110,220,140,.72)" stroke-width="1"/><circle cx="11" cy="11" r="4.5" stroke="rgba(110,220,140,.4)" stroke-width="1"/><circle cx="11" cy="11" r="1.4" fill="rgba(110,220,140,.9)"/><line x1="11" y1="1" x2="11" y2="6.5" stroke="rgba(110,220,140,.36)" stroke-width="1"/><line x1="11" y1="15.5" x2="11" y2="21" stroke="rgba(110,220,140,.36)" stroke-width="1"/><line x1="1" y1="11" x2="6.5" y2="11" stroke="rgba(110,220,140,.36)" stroke-width="1"/><line x1="15.5" y1="11" x2="21" y2="11" stroke="rgba(110,220,140,.36)" stroke-width="1"/></svg></div><div class="LTT">Diagnóstico de Madurez Digital</div><p class="LDC">Responde 15 preguntas y recibe tu puntuación, mapa de brechas por dimensión y recomendaciones priorizadas al instante.</p><div class="LMI"><strong>3-5 min</strong>&nbsp;·&nbsp;<strong>5 dimensiones</strong>&nbsp;·&nbsp;Gratis</div><div class="lc-cta"><button type="button" class="bP" onclick="diagOpen()">Iniciar diagnóstico</button><span class="badge bF">Gratis</span></div></div>
         <div class="LV"><div class="gbg" style="opacity:.18;"></div><div style="position:relative;z-index:1;"><svg width="75" height="75" viewBox="0 0 75 75" fill="none"><circle cx="37.5" cy="37.5" r="35" stroke="rgba(110,220,140,.1)" stroke-width="1"/><circle cx="37.5" cy="37.5" r="25" stroke="rgba(110,220,140,.08)" stroke-width="1"/><circle cx="37.5" cy="37.5" r="15" stroke="rgba(0,190,200,.1)" stroke-width="1"/><circle cx="37.5" cy="37.5" r="4" fill="rgba(110,220,140,.4)"/><line x1="37.5" y1="2.5" x2="37.5" y2="20" stroke="rgba(110,220,140,.26)" stroke-width="1.2"/><line x1="37.5" y1="55" x2="37.5" y2="72.5" stroke="rgba(110,220,140,.26)" stroke-width="1.2"/><line x1="2.5" y1="37.5" x2="20" y2="37.5" stroke="rgba(110,220,140,.26)" stroke-width="1.2"/><line x1="55" y1="37.5" x2="72.5" y2="37.5" stroke="rgba(110,220,140,.26)" stroke-width="1.2"/></svg></div></div>
       </div>
 
       <!-- ── EN VIVO: Canvas ── -->
       <div class="LC tilt rev">
-        <div class="lc-body"><div class="LST slv"><div class="LD"></div>En vivo</div><div class="LICO" style="border-color:rgba(0,192,208,.2);background:rgba(0,192,208,.05);"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="1.5" y="2.5" width="17" height="15" rx="1" stroke="rgba(0,200,215,.72)" stroke-width="1"/><line x1="7" y1="2.5" x2="7" y2="12" stroke="rgba(0,200,215,.4)" stroke-width="1"/><line x1="13" y1="2.5" x2="13" y2="12" stroke="rgba(0,200,215,.4)" stroke-width="1"/><line x1="1.5" y1="12" x2="18.5" y2="12" stroke="rgba(0,200,215,.4)" stroke-width="1"/><line x1="10" y1="12" x2="10" y2="17.5" stroke="rgba(0,200,215,.4)" stroke-width="1"/></svg></div><div class="LTT">Generador de Modelo de Negocio</div><p class="LDC">Construye tu Business Model Canvas (metodología Osterwalder): 9 bloques generados según tu negocio, descargable en PNG.</p><div class="LMI"><strong>4-6 min</strong>&nbsp;·&nbsp;<strong>9 bloques</strong>&nbsp;·&nbsp;Gratis</div><div class="lc-cta"><div class="bP" onclick="bmcOpen()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')bmcOpen()">Crear mi canvas</div><span class="badge bF">Gratis</span></div></div>
+        <div class="lc-body"><div class="LST slv"><div class="LD"></div>En vivo</div><div class="LICO" style="border-color:rgba(0,192,208,.2);background:rgba(0,192,208,.05);"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><rect x="1.5" y="2.5" width="17" height="15" rx="1" stroke="rgba(0,200,215,.72)" stroke-width="1"/><line x1="7" y1="2.5" x2="7" y2="12" stroke="rgba(0,200,215,.4)" stroke-width="1"/><line x1="13" y1="2.5" x2="13" y2="12" stroke="rgba(0,200,215,.4)" stroke-width="1"/><line x1="1.5" y1="12" x2="18.5" y2="12" stroke="rgba(0,200,215,.4)" stroke-width="1"/><line x1="10" y1="12" x2="10" y2="17.5" stroke="rgba(0,200,215,.4)" stroke-width="1"/></svg></div><div class="LTT">Generador de Modelo de Negocio</div><p class="LDC">Construye tu Business Model Canvas (metodología Osterwalder): 9 bloques generados según tu negocio, descargable en PNG.</p><div class="LMI"><strong>4-6 min</strong>&nbsp;·&nbsp;<strong>9 bloques</strong>&nbsp;·&nbsp;Gratis</div><div class="lc-cta"><button type="button" class="bP" onclick="bmcOpen()">Crear mi canvas</button><span class="badge bF">Gratis</span></div></div>
       </div>
 
       <!-- ── EN VIVO: Roadmap ── -->
       <div class="LC tilt rev">
-        <div class="lc-body"><div class="LST slv"><div class="LD"></div>En vivo</div><div class="LICO" style="border-color:rgba(208,136,56,.22);background:rgba(208,136,56,.05);"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="4" r="2.2" stroke="rgba(230,160,80,.75)" stroke-width="1"/><circle cx="10" cy="10" r="2.2" stroke="rgba(230,160,80,.75)" stroke-width="1"/><circle cx="16" cy="16" r="2.2" stroke="rgba(230,160,80,.75)" stroke-width="1"/><line x1="5.6" y1="5.6" x2="8.4" y2="8.4" stroke="rgba(230,160,80,.4)" stroke-width="1"/><line x1="11.6" y1="11.6" x2="14.4" y2="14.4" stroke="rgba(230,160,80,.4)" stroke-width="1"/></svg></div><div class="LTT">Ruta de Transformación Digital</div><p class="LDC">Hoja de ruta por fases con pasos concretos, tiempos estimados y quick wins, adaptada al tamaño y madurez de tu empresa.</p><div class="LMI"><strong>3-4 min</strong>&nbsp;·&nbsp;<strong>4 fases</strong>&nbsp;·&nbsp;Gratis</div><div class="lc-cta"><div class="bP" onclick="rmOpen()" role="button" tabindex="0" onkeydown="if(event.key==='Enter')rmOpen()">Generar mi ruta</div><span class="badge bF">Gratis</span></div></div>
+        <div class="lc-body"><div class="LST slv"><div class="LD"></div>En vivo</div><div class="LICO" style="border-color:rgba(208,136,56,.22);background:rgba(208,136,56,.05);"><svg width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="4" cy="4" r="2.2" stroke="rgba(230,160,80,.75)" stroke-width="1"/><circle cx="10" cy="10" r="2.2" stroke="rgba(230,160,80,.75)" stroke-width="1"/><circle cx="16" cy="16" r="2.2" stroke="rgba(230,160,80,.75)" stroke-width="1"/><line x1="5.6" y1="5.6" x2="8.4" y2="8.4" stroke="rgba(230,160,80,.4)" stroke-width="1"/><line x1="11.6" y1="11.6" x2="14.4" y2="14.4" stroke="rgba(230,160,80,.4)" stroke-width="1"/></svg></div><div class="LTT">Ruta de Transformación Digital</div><p class="LDC">Hoja de ruta por fases con pasos concretos, tiempos estimados y quick wins, adaptada al tamaño y madurez de tu empresa.</p><div class="LMI"><strong>3-4 min</strong>&nbsp;·&nbsp;<strong>4 fases</strong>&nbsp;·&nbsp;Gratis</div><div class="lc-cta"><button type="button" class="bP" onclick="rmOpen()">Generar mi ruta</button><span class="badge bF">Gratis</span></div></div>
       </div>
     </div>
 
@@ -3571,7 +3573,7 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="DLNK">Visitar →</div>
   </div>
 </a>
-<a href="http://www.meshy.ai" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Imagen" style="text-decoration:none;display:block;">
+<a href="https://www.meshy.ai" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Imagen" style="text-decoration:none;display:block;">
   <div class="DCH">
     <div class="DIO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(200,145,50,.65)" stroke-width="1"/><circle cx="6.5" cy="6.5" r="2.2" stroke="rgba(200,145,50,.4)" stroke-width="1"/><circle cx="6.5" cy="6.5" r=".9" fill="rgba(200,145,50,.85)"/></svg></div>
     <span class="badge bPaid">De pago</span>
@@ -3584,7 +3586,7 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="DLNK">Visitar →</div>
   </div>
 </a>
-<a href="https://huggingface.co/spaces/jbilcke‑hf/ai‑comic‑factory" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Imagen" style="text-decoration:none;display:block;">
+<a href="https://huggingface.co/spaces/jbilcke-hf/ai-comic-factory" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Imagen" style="text-decoration:none;display:block;">
   <div class="DCH">
     <div class="DIO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(200,145,50,.65)" stroke-width="1"/><circle cx="6.5" cy="6.5" r="2.2" stroke="rgba(200,145,50,.4)" stroke-width="1"/><circle cx="6.5" cy="6.5" r=".9" fill="rgba(200,145,50,.85)"/></svg></div>
     <span class="badge bF">🔓 Gratis</span>
@@ -3597,7 +3599,7 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="DLNK">Visitar →</div>
   </div>
 </a>
-<a href="https://www.napster.ai/studio" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Imagen" style="text-decoration:none;display:block;">
+<a href="https://www.napster.ai/" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Imagen" style="text-decoration:none;display:block;">
   <div class="DCH">
     <div class="DIO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(200,145,50,.65)" stroke-width="1"/><circle cx="6.5" cy="6.5" r="2.2" stroke="rgba(200,145,50,.4)" stroke-width="1"/><circle cx="6.5" cy="6.5" r=".9" fill="rgba(200,145,50,.85)"/></svg></div>
     <span class="badge bPaid">De pago</span>
@@ -3675,13 +3677,13 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="DLNK">Visitar →</div>
   </div>
 </a>
-<a href="https://replicate.com/zsxkib/smart-thinksound" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Audio" style="text-decoration:none;display:block;">
+<a href="https://github.com/QwenAudio/ThinkSound" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Audio" style="text-decoration:none;display:block;">
   <div class="DCH">
     <div class="DIO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(200,145,50,.65)" stroke-width="1"/><circle cx="6.5" cy="6.5" r="2.2" stroke="rgba(200,145,50,.4)" stroke-width="1"/><circle cx="6.5" cy="6.5" r=".9" fill="rgba(200,145,50,.85)"/></svg></div>
     <span class="badge bF">🔓 Gratis</span>
   </div>
   <div class="DN">Thinksound</div>
-  <p class="DD">Analiza un fotograma de video con Claude 4 Sonnet y genera de forma automática prompts profesionales para ThinkSound, facilitando la generac…</p>
+  <p class="DD">Proyecto de generación de sonido sincronizado con video. Incluye ejemplos, modelos e instrucciones de uso.</p>
   <div class="DTG"><span class="DT">En prueba</span></div>
   <div class="DDF">
     <div class="DTYPE">Audio</div>
@@ -3818,7 +3820,7 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="DLNK">Visitar →</div>
   </div>
 </a>
-<a href="https://www.wan-ai.org/" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Video" style="text-decoration:none;display:block;">
+<a href="https://wan.video/" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Video" style="text-decoration:none;display:block;">
   <div class="DCH">
     <div class="DIO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(200,145,50,.65)" stroke-width="1"/><circle cx="6.5" cy="6.5" r="2.2" stroke="rgba(200,145,50,.4)" stroke-width="1"/><circle cx="6.5" cy="6.5" r=".9" fill="rgba(200,145,50,.85)"/></svg></div>
     <span class="badge bF">🔓 Gratis</span>
@@ -4507,7 +4509,7 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
     <div class="DLNK">Visitar →</div>
   </div>
 </a>
-<a href="https://hypermode.ai" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Auto" style="text-decoration:none;display:block;">
+<a href="https://github.com/hypermodeinc" target="_blank" rel="noopener" class="DC2 tilt rev" data-cat="Auto" style="text-decoration:none;display:block;">
   <div class="DCH">
     <div class="DIO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><circle cx="6.5" cy="6.5" r="5.5" stroke="rgba(200,145,50,.65)" stroke-width="1"/><circle cx="6.5" cy="6.5" r="2.2" stroke="rgba(200,145,50,.4)" stroke-width="1"/><circle cx="6.5" cy="6.5" r=".9" fill="rgba(200,145,50,.85)"/></svg></div>
     <span class="badge bPaid">De pago</span>
@@ -4737,21 +4739,21 @@ textarea.tool-input { resize: vertical; min-height: 76px; line-height: 1.6; }
           <div class="CCI"><div class="CCICO"><svg width="13" height="13" viewBox="0 0 13 13" fill="none"><rect x="1" y="1" width="11" height="11" stroke="rgba(90,175,170,.72)" stroke-width="1"/><circle cx="2.8" cy="2.8" r=".55" fill="rgba(90,175,170,.72)"/><line x1="2.8" y1="4.6" x2="2.8" y2="9.8" stroke="rgba(90,175,170,.72)" stroke-width=".9"/><polyline points="5,4.6 5,7 8,7 8,9.8" stroke="rgba(90,175,170,.72)" stroke-width=".9" fill="none"/><line x1="5" y1="6.6" x2="7" y2="4.6" stroke="rgba(90,175,170,.72)" stroke-width=".9"/></svg></div><div><div class="CCLBL">LinkedIn</div><div class="CCVAL">linkedin.com/in/jorgeandrescasas</div></div></div>
         </div>
         <div class="SOC">
-          <div class="SB" title="Ver mi perfil profesional"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><rect x="1" y="1" width="9" height="9" stroke="rgba(90,175,170,.5)" stroke-width=".9"/><circle cx="2.5" cy="2.5" r=".45" fill="rgba(90,175,170,.5)"/><line x1="2.5" y1="4.2" x2="2.5" y2="8.8" stroke="rgba(90,175,170,.5)" stroke-width=".9"/><polyline points="4.2,4.2 4.2,6.5 7,6.5 7,8.8" stroke="rgba(90,175,170,.5)" stroke-width=".9" fill="none"/></svg></div>
-          <div class="SB" title="Escribirme por correo"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><rect x="1" y="2.2" width="9" height="7.5" stroke="rgba(90,175,170,.5)" stroke-width=".9"/><path d="M1 2.2L5.5 6.5L10 2.2" stroke="rgba(90,175,170,.5)" stroke-width=".9"/></svg></div>
+          <a class="SB" aria-label="Ver mi perfil profesional" title="Ver mi perfil profesional" href="https://www.linkedin.com/in/jorgeandrescasas/"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><rect x="1" y="1" width="9" height="9" stroke="rgba(90,175,170,.5)" stroke-width=".9"/><circle cx="2.5" cy="2.5" r=".45" fill="rgba(90,175,170,.5)"/><line x1="2.5" y1="4.2" x2="2.5" y2="8.8" stroke="rgba(90,175,170,.5)" stroke-width=".9"/><polyline points="4.2,4.2 4.2,6.5 7,6.5 7,8.8" stroke="rgba(90,175,170,.5)" stroke-width=".9" fill="none"/></svg></a>
+          <a class="SB" aria-label="Escribirme por correo" title="Escribirme por correo" href="mailto:jorgecasasacero@gmail.com"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><rect x="1" y="2.2" width="9" height="7.5" stroke="rgba(90,175,170,.5)" stroke-width=".9"/><path d="M1 2.2L5.5 6.5L10 2.2" stroke="rgba(90,175,170,.5)" stroke-width=".9"/></svg></a>
           <div class="SB" onclick="go('streaming')" title="Ir a mis canales"><svg width="11" height="11" viewBox="0 0 11 11" fill="none"><polygon points="3,2 9,5.5 3,9" fill="rgba(90,175,170,.5)"/></svg></div>
         </div>
       </div>
-      <div>
-        <div class="FG rev"><label class="FLBL">Nombre *</label><input type="text" class="FIN" id="f-name" placeholder="Nombre"></div>
-        <div class="FG rev"><label class="FLBL">Email *</label><input type="email" class="FIN" id="f-email" placeholder="Correo electrónico"></div>
-        <div class="FG rev"><label class="FLBL">Organización</label><input type="text" class="FIN" id="f-org" placeholder="Empresa o institución (opcional)"></div>
-        <div class="FG rev"><label class="FLBL">¿Cómo puedo ayudarte? *</label><textarea class="FTXT" id="f-msg" placeholder="Describe tu proyecto o necesidad"></textarea></div>
+      <form id="contact-form">
+        <div class="FG rev"><label class="FLBL" for="f-name">Nombre *</label><input type="text" class="FIN" id="f-name" required placeholder="Nombre"></div>
+        <div class="FG rev"><label class="FLBL" for="f-email">Email *</label><input type="email" class="FIN" id="f-email" required placeholder="Correo electrónico"></div>
+        <div class="FG rev"><label class="FLBL" for="f-org">Organización</label><input type="text" class="FIN" id="f-org" placeholder="Empresa o institución (opcional)"></div>
+        <div class="FG rev"><label class="FLBL" for="f-msg">¿Cómo puedo ayudarte? *</label><textarea class="FTXT" id="f-msg" required placeholder="Describe tu proyecto o necesidad"></textarea></div>
         <div class="rev" style="display:flex;align-items:center;gap:14px;flex-wrap:wrap;">
-          <div class="bP" id="fsend" onclick="sendForm()">Enviar consulta</div>
+          <button class="bP" type="submit" id="fsend">Enviar consulta</button><span class="contact-note" role="status" id="contact-status"></span>
           <div class="contact-note">También puedes escribir a <a href="mailto:jorgecasasacero@gmail.com">jorgecasasacero@gmail.com</a></div>
         </div>
-      </div>
+      </form>
     </div>
   </div>
   <div class="NS-W"><div class="NS-T">Continúa explorando</div><div class="NS-G">
@@ -4968,7 +4970,7 @@ document.querySelectorAll('.planet').forEach(pl=>{
 });
 
 // ══ MAIN LOOP ══
-function loop(ts){ drawStars(); movePlanets(ts); requestAnimationFrame(loop); }
+function loop(ts){ if(!CUR_PAGE){ drawStars(); movePlanets(ts); } requestAnimationFrame(loop); }
 
 // ══ CURSOR ══
 const CUR=document.getElementById('cur'), CUR2=document.getElementById('cur2');
@@ -5086,13 +5088,19 @@ const LNAME=document.getElementById('lname'), LDOT=document.getElementById('ldot
 const UNI_EL=document.getElementById('uni'), PROG=document.getElementById('prog');
 let CUR_PAGE=null;
 
+let navigationTimer;
 function go(pageId){
+  const target = document.getElementById('pg-'+pageId);
+  if (!target || !target.classList.contains('pg')) return;
+  clearTimeout(navigationTimer);
+  if(location.hash !== '#'+pageId) history.pushState(null, '', '#'+pageId);
   if(CUR_PAGE===pageId) return;
   const col=PCOLORS[pageId]||'#c9a84c';
   WARP.style.background=`radial-gradient(circle at 50% 50%,#fff 0%,${col} 10%,transparent 65%)`;
   WARP.classList.add('go');
-  setTimeout(()=>{
-    UNI_EL?.classList.add('out');
+  navigationTimer=setTimeout(()=>{
+    UNI_EL.inert=true; PAGES.inert=false;
+    UNI_EL.classList.add('out');
     PAGES.classList.add('show'); PAGES.scrollTop=0;
     document.querySelectorAll('.pg').forEach(p=>p.classList.remove('show'));
     const t=document.getElementById('pg-'+pageId); if(t) t.classList.add('show');
@@ -5103,6 +5111,9 @@ function go(pageId){
     if(PROG) PROG.classList.add('show');
     LDOT.style.background=col; LOC.style.borderColor=col+'28';
     LNAME.textContent=PNAMES[pageId]||pageId;
+    const heading = target.querySelector('h1,h2,.sttl') || target;
+    heading.tabIndex = -1;
+    heading.focus({preventScroll:true});
     showZC(false);
     setTimeout(revealInit,80);
   },320);
@@ -5110,14 +5121,17 @@ function go(pageId){
 }
 
 function back(){
-  if (['#blog', '#lab'].includes(location.hash)) history.replaceState(null, '', location.pathname + location.search);
+  clearTimeout(navigationTimer);
+  if(location.hash) history.pushState(null, '', location.pathname + location.search);
   WARP.style.background='radial-gradient(circle at 50%,rgba(201,168,76,.5) 0%,rgba(201,168,76,.12) 18%,transparent 60%)';
   WARP.classList.add('go');
-  setTimeout(()=>{
+  navigationTimer=setTimeout(()=>{
+    PAGES.inert=true; UNI_EL.inert=false;
     PAGES.classList.remove('show'); UNI_EL?.classList.remove('out');
     BK.classList.remove('show'); LOC.classList.remove('show');
     if(PROG) PROG.classList.remove('show');
     document.getElementById('pl-'+CUR_PAGE)?.classList.remove('active-pg');
+    document.getElementById('pl-'+CUR_PAGE)?.focus({preventScroll:true});
     CUR_PAGE=null; PAGES.scrollTop=0; showZC(true);
   },320);
   setTimeout(()=>WARP.classList.remove('go'),640);
@@ -5130,8 +5144,11 @@ PAGES?.addEventListener('scroll',function(){
 });
 
 // ══ 3D CARD TILT ══
+const tiltReady = new WeakSet();
 function initTilt(){
   document.querySelectorAll('.pg.show .tilt').forEach(card=>{
+    if(tiltReady.has(card)) return;
+    tiltReady.add(card);
     card.addEventListener('mousemove',e=>{
       const r=card.getBoundingClientRect();
       const x=(e.clientX-r.left)/r.width-.5, y=(e.clientY-r.top)/r.height-.5;
@@ -5158,79 +5175,34 @@ function revealInit(){
   initTilt();
 }
 
-// ══ FORM (real mailto:) ══
-function sendForm(){
-  const btn = document.getElementById('fsend');
-  if(!btn) return;
-  const n = (document.getElementById('f-name')?.value||'').trim();
-  const e = (document.getElementById('f-email')?.value||'').trim();
-  const o = (document.getElementById('f-org')?.value||'').trim();
-  const m = (document.getElementById('f-msg')?.value||'').trim();
-
-  // Validación
-  if(!n || !e || !m){
-    btn.style.background='#7a1010';
-    btn.textContent='Completa los campos requeridos';
-    setTimeout(()=>{btn.style.background=''; btn.textContent='Enviar consulta';}, 2400);
-    return;
-  }
-  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(e);
-  if(!emailOk){
-    btn.style.background='#7a1010';
-    btn.textContent='Revisa tu correo electrónico';
-    setTimeout(()=>{btn.style.background=''; btn.textContent='Enviar consulta';}, 2400);
-    return;
-  }
-
-  // Estado enviando
-  btn.style.pointerEvents = 'none';
-  btn.textContent = 'Enviando...';
-
-  // Envío a Formspree
-  fetch('https://formspree.io/f/mzdqenwp', {
-    method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'Accept': 'application/json'
-    },
-    body: JSON.stringify({
-      name:         n,
-      email:        e,
-      organization: o || 'No indicada',
-      message:      m,
-      _subject:     `Consulta desde jac-universe-web — ${n}`,
-      _replyto:     e
-    })
-  })
-  .then(async response => { if (!response.ok) throw new Error('No se pudo registrar el mensaje'); return response.json(); })
-  .then(data => {
-    if(data.ok){
-      // Éxito
-      btn.style.background = 'rgba(80,180,100,.2)';
-      btn.style.borderColor = 'rgba(80,180,100,.5)';
-      btn.style.color = '#80e898';
-      btn.textContent = 'El formulario recibió tu mensaje';
-      // Limpiar campos
-      ['f-name','f-email','f-org','f-msg'].forEach(id=>{
-        const el = document.getElementById(id);
-        if(el) el.value = '';
-      });
-      setTimeout(()=>{
-        btn.style.background=''; btn.style.borderColor='';
-        btn.style.color=''; btn.textContent='Enviar consulta';
-        btn.style.pointerEvents='auto';
-      }, 5000);
-    } else {
-      throw new Error(data.error || 'Error desconocido');
+document.getElementById('contact-form').addEventListener('submit', async event => {
+  event.preventDefault();
+  const form=event.currentTarget, btn=document.getElementById('fsend');
+  if(btn.disabled) return;
+  const value=id=>document.getElementById(id).value.trim();
+  const status=document.getElementById('contact-status');
+  for(const id of ['f-name','f-msg']){
+    if(!value(id)){
+      status.textContent='Completa el campo indicado.';
+      document.getElementById(id).focus();
+      return;
     }
-  })
-  .catch(err => {
-    btn.style.background='#7a1010';
-    btn.textContent='Error al enviar — intenta de nuevo';
-    btn.style.pointerEvents='auto';
-    setTimeout(()=>{btn.style.background=''; btn.textContent='Enviar consulta';}, 3000);
-  });
-}
+  }
+  btn.disabled=true;
+  status.textContent='Enviando…';
+  try {
+    const response=await fetch('https://formspree.io/f/mzdqenwp',{
+      method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json'},
+      body:JSON.stringify({name:value('f-name'),email:value('f-email'),organization:value('f-org'),
+        message:value('f-msg'),_subject:'Consulta desde jac-universe-web — '+value('f-name'),_replyto:value('f-email')})
+    });
+    if(!response.ok || !(await response.json()).ok) throw new Error();
+    status.textContent='El formulario recibió tu mensaje.';
+    form.reset();
+  } catch {
+    status.textContent='No se pudo enviar. Intenta de nuevo o usa el correo de contacto.';
+  } finally { btn.disabled=false; }
+});
 
 // ══ UI ══
 const arsenalTabs = document.querySelectorAll('[data-arsenal-filter]');
@@ -5258,6 +5230,7 @@ document.querySelectorAll('.FB').forEach(b=>b.addEventListener('click',()=>{
 }));
 
 document.addEventListener('keydown',e=>{
+  if(document.getElementById('diag-overlay')?.classList.contains('open')) return;
   if(SRCH_OV?.classList.contains('open')){if(e.key==='Escape') closeSearch(); return;}
   if(e.key==='Escape'&&CUR_PAGE){back(); return;}
   if((e.metaKey||e.ctrlKey)&&e.key==='k'){e.preventDefault(); openSearch(); return;}
@@ -5276,7 +5249,14 @@ initCanvas();
 buildSystem();
 initBlobs();
 requestAnimationFrame(loop);
-if(['#blog', '#lab'].includes(location.hash)) go(location.hash.slice(1));
+function restoreRoute(){
+  if(document.getElementById('diag-overlay')?.classList.contains('open')) diagClose();
+  const id=location.hash.slice(1);
+  if(document.getElementById('pg-'+id)) go(id);
+  else if(!id) back();
+}
+window.addEventListener('hashchange',restoreRoute);
+if(location.hash) restoreRoute();
 
 
 // ══ DIRECTORY FILTER ══
@@ -5886,8 +5866,8 @@ const DIAG_DATA = {
     { min: 0,  name: 'Inicial',       color: '#c06060', desc: 'La transformación digital aún no despega de forma estructurada. La buena noticia: el potencial de mejora es enorme y los primeros pasos generan impacto rápido.' },
     { min: 30, name: 'En desarrollo', color: '#d08838', desc: 'Hay avances reales pero fragmentados. El reto ahora es articular esfuerzos bajo una estrategia común y priorizar con criterio.' },
     { min: 50, name: 'Definido',      color: '#c9a84c', desc: 'La organización tiene bases sólidas. Es momento de escalar lo que funciona y cerrar las brechas de las dimensiones más débiles.' },
-    { min: 70, name: 'Avanzado',      color: '#6aaec8', desc: 'Madurez digital por encima del promedio. El foco debe estar en innovación continua, IA aplicada y ventaja competitiva sostenible.' },
-    { min: 86, name: 'Líder',         color: '#56cc72', desc: 'Nivel de referencia en el mercado. El desafío es mantener el ritmo, anticipar disrupciones y convertir la madurez en resultados de negocio.' }
+    { min: 70, name: 'Avanzado',      color: '#6aaec8', desc: 'Nivel avanzado según esta rúbrica. El foco debe estar en innovación continua, IA aplicada y ventaja competitiva sostenible.' },
+    { min: 86, name: 'Líder',         color: '#56cc72', desc: 'Nivel superior de esta rúbrica. El desafío es mantener el ritmo, anticipar disrupciones y convertir la madurez en resultados de negocio.' }
   ],
   recs: {
     0: 'Formalizar una estrategia digital con objetivos medibles, patrocinio directivo y presupuesto explícito. Sin dirección clara, los esfuerzos se dispersan. Un taller de alineación estratégica con los líderes es el primer paso de mayor retorno.',
@@ -5900,9 +5880,16 @@ const DIAG_DATA = {
 
 let diagState = { step: -1, answers: [] };
 
+let labTrigger;
+function showLab(){
+  labTrigger=document.activeElement;
+  document.getElementById('diag-overlay').classList.add('open');
+  PAGES.inert=true; BK.inert=true;
+  document.getElementById('diag-close').focus();
+}
 function diagOpen(){
   diagState = { step: -1, answers: new Array(DIAG_DATA.questions.length).fill(null) };
-  document.getElementById('diag-overlay').classList.add('open');
+  showLab();
   document.body.style.overflow = 'hidden';
   diagRender();
 }
@@ -5910,6 +5897,7 @@ function diagClose(){
   document.getElementById('diag-overlay').classList.remove('open');
   document.getElementById('diag-box').classList.remove('wide');
   document.body.style.overflow = '';
+  PAGES.inert=false; BK.inert=false; labTrigger?.focus({preventScroll:true});
 }
 function diagRender(){
   const c = document.getElementById('diag-content');
@@ -5941,9 +5929,9 @@ function diagRender(){
   const total = DIAG_DATA.questions.length;
   const pct = Math.round((s / total) * 100);
   const optsHtml = DIAG_DATA.opts.map((opt, i) => `
-    <div class="diag-opt ${diagState.answers[s] === i ? 'sel' : ''}" onclick="diagAnswer(${i})">
+    <button type="button" class="diag-opt ${diagState.answers[s] === i ? 'sel' : ''}" onclick="diagAnswer(${i})">
       <span class="diag-opt-n">${i+1}</span>${opt}
-    </div>`).join('');
+    </button>`).join('');
 
   c.innerHTML = `
     <div id="diag-progress">
@@ -5993,7 +5981,7 @@ function diagResults(c){
       <div id="diag-score-lbl">de 100 puntos</div>
       <div id="diag-level" style="border-color:${level.color}66;background:${level.color}12;color:${level.color};">Nivel: ${level.name}</div>
     </div>
-    <p class="diag-desc" style="text-align:center;">${level.desc}</p>
+    <p class="diag-desc" style="text-align:center;">${level.desc} Cada respuesta vale de 0 a 4. Convertimos cada dimensión a porcentaje y promediamos las cinco con el mismo peso.</p>
     <div id="diag-radar-wrap"><canvas id="diag-radar" width="340" height="250" aria-hidden="true"></canvas></div>
     <dl class="diag-dim-scores" aria-label="Puntuación por dimensión">
       ${DIAG_DATA.dims.map((dimension, i) => `<div><dt>${dimension}</dt><dd>${dimPct[i]}%</dd></div>`).join('')}
@@ -6231,7 +6219,7 @@ function bmcOpen(){
   bmcState = { step: -1, data: {} };
   const box = document.getElementById('diag-box');
   box.classList.remove('wide');
-  document.getElementById('diag-overlay').classList.add('open');
+  showLab();
   document.body.style.overflow = 'hidden';
   bmcRender();
 }
@@ -6268,8 +6256,8 @@ function bmcRender(){
     fieldHtml = `<textarea class="tool-input" id="bmc-field" placeholder="${q.ph||''}" oninput="bmcState.data['${q.key}']=this.value;bmcCheckNext()">${escapeLabText(val)}</textarea>`;
   } else {
     fieldHtml = `<div class="tool-select-grid">` + q.opts.map(o => `
-      <div class="diag-opt ${val===o?'sel':''}" onclick="bmcState.data['${q.key}']='${o.replace(/'/g,"\\'")}';bmcState.step++;bmcRender()">
-        ${o}</div>`).join('') + `</div>`;
+      <button type="button" class="diag-opt ${val===o?'sel':''}" onclick="bmcState.data['${q.key}']='${o.replace(/'/g,"\\'")}';bmcState.step++;bmcRender()">
+        ${o}</button>`).join('') + `</div>`;
   }
 
   c.innerHTML = `
@@ -6496,7 +6484,7 @@ let rmState = { step:-1, data:{} };
 function rmOpen(){
   rmState = { step:-1, data:{} };
   document.getElementById('diag-box').classList.remove('wide');
-  document.getElementById('diag-overlay').classList.add('open');
+  showLab();
   document.body.style.overflow = 'hidden';
   rmRender();
 }
@@ -6534,7 +6522,7 @@ function rmRender(){
     <div class="diag-dim" style="color:rgba(230,160,80,.8);">Transformación Digital</div>
     <div class="diag-q">${q.label}</div>
     <div class="diag-opts">${q.opts.map(o=>`
-      <div class="diag-opt ${val===o?'sel':''}" onclick="rmState.data['${q.key}']='${o.replace(/'/g,"\\'")}';rmState.step++;rmRender()">${o}</div>`).join('')}
+      <button type="button" class="diag-opt ${val===o?'sel':''}" onclick="rmState.data['${q.key}']='${o.replace(/'/g,"\\'")}';rmState.step++;rmRender()">${o}</button>`).join('')}
     </div>
     <div class="diag-nav">
       <button class="diag-btn ghost" onclick="rmState.step--;rmRender()" ${s===0?'style="visibility:hidden"':''}>← Anterior</button>
