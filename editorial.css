@@ -7,6 +7,17 @@ dt{font-weight:bold;color:#f0d58f}dd{margin:0 0 .8em}h1{overflow-wrap:anywhere}
 
 .article-header{padding:clamp(20px,5vw,46px);border:1px solid #e1c1854a;border-radius:23px;background:radial-gradient(ellipse at 85% 0%,#d6a95335,transparent 72%),linear-gradient(150deg,#31233a,#151222);box-shadow:inset 0 1px 0 #ffe0a13b}
 .article-header h1{margin:.3em 0 .05em}.article-header time{color:#ebcb8e;font:600 .9rem system-ui,sans-serif}
+main:has(.article-header) h2 {
+  font-size: clamp(1.5625rem, 1.35rem + .9vw, 1.875rem);
+  line-height: 1.24;
+  margin-block: 1.3em .5em;
+}
+main:has(.article-header) h3 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+  margin-block: 1.2em .4em;
+}
+main:has(.article-header) :is(h2, h3) + p { margin-top: 0; }
 .article-lead{font-size:1.23rem;color:#f3dfbd;margin-block:1.6rem}
 .article-flow,.article-callout{margin:1.4rem 0;padding:clamp(15px,3vw,25px);border:1px solid #e1c18553;border-radius:18px;background:linear-gradient(153deg,#e6c78b18,#291a3770);box-shadow:inset 0 1px 0 #ffe2a63b}
 .article-flow figcaption,.article-callout h2{color:#f0d58f;font-weight:700}
