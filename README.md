@@ -29,13 +29,11 @@ Sistema solar interactivo con navegación inmersiva. Dark/gold aesthetic, respon
 - Canvas API (starfield + flow field generativo)
 - IntersectionObserver (scroll animations)
 - LocalStorage (persistencia de temas)
-- Sin dependencias externas — single-file deployment
+- Compilación estática con Node.js y sin paquetes npm
 
 ### Cómo usar
 
-1. Descarga `index.html`
-2. Abre en navegador (funciona sin servidor)
-3. O deploy a cualquier hosting: Vercel, Netlify, Hostinger
+Ejecuta `node scripts/build.mjs` desde la raíz del proyecto. La compilación genera `dist/` con la portada, los artículos, las rutas públicas y su sitemap. Sírvela desde la raíz de un host estático con rutas limpias (por ejemplo, `/servicios` debe servir `servicios.html`).
 
 ### Deploy automático
 
@@ -45,7 +43,8 @@ URL en vivo: https://jac-universe-web.vercel.app/
 
 ### Archivos
 
-- `index.html` — Página completa, ~395KB incluye imágenes base64
+- `index.html` — Plantilla de la portada y navegación orbital
+- `scripts/build.mjs` — Compila la versión estática y las rutas públicas con sus propios metadatos
 - `DESIGN_SYSTEM.md` — Documentación de colores, tipografía, componentes, roadmap
 - `README.md` — Este archivo
 
